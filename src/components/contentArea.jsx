@@ -8,7 +8,7 @@ const ContentArea = () => {
         <img className="text-logo" src="assets/images/text-logo.png" alt="Logo" />
       </div>
       <div className="text-content">
-        <p>Dodo is our upcoming puzzle game.</p>
+        <p>Dodo is our new puzzle game!</p>
         <p>Try out our web demo on <a href="https://ollieboyne.itch.io/dodo-demo"><b>itch.io</b></a>, and check us out on <a href="https://store.steampowered.com/app/2700250/Dodo/"><b>Steam</b></a></p>
       </div>
       <div className="embed-container">
