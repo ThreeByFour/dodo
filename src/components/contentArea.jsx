@@ -15,6 +15,7 @@ const ContentArea = () => {
           <iframe frameborder="0" src="https://itch.io/embed/2320056?bg_color=ffffff&amp;fg_color=222222&amp;link_color=3aceea&amp;border_color=ffffff" width="100%" height="167"><a href="https://ollieboyne.itch.io/dodo-demo">Dodo demo by OllieBoyne</a></iframe>
           <iframe src="https://store.steampowered.com/widget/2700250/" frameBorder="0" width="100%" height="190"></iframe>
       </div>
+      <footer className="copyright">&copy; 2026 Ollie Boyne</footer>
     </div>
   );
 };
